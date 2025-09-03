@@ -1,0 +1,28 @@
+.buttons{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+    box-sizing: 15px;
+}
+
+
+.red{
+    background-color: red;
+    color:black;
+}
+
+.blue{
+    background-color: blue;
+    color:white;
+}
+
+
+.green{
+    background-color: green;
+    color:white;
+}
+
+.yellow{
+    background-color: yellow;
+}
